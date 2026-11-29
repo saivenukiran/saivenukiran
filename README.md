@@ -15,38 +15,38 @@
 
 <h3 align="left">🤖 Recent work: AI infrastructure and agents (2026)</h3>
 
-These repositories are private. Below is a high-level view, and I'm happy to give a live demo of any of it.
+These repositories are private. Below is a high-level view, and I'm happy to give a live demo of any of it. Commit counts are from each repo's main branch, as of November 2026: **6,079 commits** across these eight repos.
 
-**LLM and vision-language inference engine** · Rust, CUDA/C++ · Feb 2026 to now
+**LLM and vision-language inference engine** · Rust, CUDA/C++ · Feb 2026 to now · **4,490 commits**
 - A from-scratch engine: one binary with an OpenAI-compatible API (also Anthropic Messages), a web UI and a Windows desktop app. It serves consumer and datacenter NVIDIA GPUs on Windows and Linux and takes text, image, audio and video input.
 - Engine work: paged KV cache with continuous batching, batched decode, CUDA-graph capture, tensor-core split-KV attention, prefix caching, speculative decoding, grammar-constrained output, and quantized weights (GGUF K-quants, AWQ with Marlin, FP8, NVFP4).
 - Measured against llama.cpp across a 50-model sweep on an RTX 5070 Ti: median decode ratio 0.96 at 1 stream and 1.09 at 8 concurrent streams. Against vLLM on an H100 (Qwen2.5-7B-AWQ): parity up to 16 concurrent requests, still behind at 64 and above.
 - Enterprise features: tenant isolation, SSO/RBAC, audit log and licence activation. Over 260 Prometheus metrics, plus Linux OS integration (hugepage KV, NUMA placement, an eBPF scheduler).
-- Scale: about 7,000 tests across 11 crates, and 3,000+ commits since February 2026.
+- Scale: about 7,000 tests across 11 crates.
 
-**Model training: pretraining from scratch and a training studio** · Python, PyTorch
+**Model training: pretraining from scratch and a training studio** · Python, PyTorch · **606 commits** (studio)
 - Pretrained a 503M-parameter decoder from scratch on 1.0B tokens on one consumer GPU, with 2.2x throughput from MXFP8 and torch.compile. Debugged a deterministic divergence (resume was silently restoring the checkpoint's learning rate) and fixed a validation metric that read only one of four domains.
 - Built an MCP-first, end-to-end-encrypted training studio for domain-tuned small models: dataset → train (local GPU, or Kaggle/RunPod/Modal) → two-stage eval that refuses regressions → GGUF quantization → serve. It has tenant-scoped data and 1,800+ tests.
 - Also: QLoRA, DPO and GRPO fine-tuning, and a Telugu speech model distilled to 4-bit (about 32 MB) for phones.
 
-**Agent SDK for agents that act on real systems** · Python
+**Agent SDK for agents that act on real systems** · Python · **53 commits**
 - About 12,700 lines, compared feature by feature against six open-source agent frameworks.
 - Tool calling, MCP, OpenAI/Anthropic/any OpenAI-compatible server with automatic fallback, checkpointed resumable runs and built-in evals.
 - Safety first: tool output is sanitised and fenced before the model sees it (prompt-injection defence), and writes are refused when they cite IDs no earlier read returned. Also a symlink-safe workspace jail, a sandboxed shell, and human approval that pauses before any side effect.
 
-**AI-driven UI test automation** · Rust, TypeScript
+**AI-driven UI test automation** · Rust, TypeScript · **402 commits**
 - Crawls a web app, writes a test suite, runs it in a real browser (Chromium family over CDP, Firefox over WebDriver BiDi) and heals selectors when the page changes.
 - Ships as one binary with a desktop app, a REST API, an MCP server so AI agents can drive it, and clients for TypeScript, Python, Java and .NET.
 
-**Security-response governance layer** · Rust
+**Security-response governance layer** · Rust · **218 commits**
 - Consumes alerts that SIEM/EDR tools already raised (Splunk, Elastic, Sentinel, CrowdStrike), correlates them and decides the next step. The decision is deterministic, with the model kept out of every decision that matters.
 - Every containment passes five gates, names a human and a reason, and is recorded on a hash-chained audit log. Vendor actions are read back, and anything unconfirmed is marked "Unconfirmed", never "Applied".
 - 1,254 tests, all run against live Splunk, Elasticsearch, Keycloak and TimescaleDB.
 
 **More**
-- A "leadership council" of role-based Claude Code agents (CTO, product, QA, GTM, board skeptic) that reviews my repos against a written plan and reports to a single inbox for my decisions.
-- An ML equity-research product: FastAPI, TimescaleDB, Redis, XGBoost and React/TypeScript, with every daily prediction graded against the real outcome.
-- [kaabil](https://github.com/saivenukiran/kaabil) *(public)*: a voice-first medicine reminder and safety companion, built for the Scaler × Wispr "Build Out Loud" hackathon.
+- A "leadership council" of role-based Claude Code agents (CTO, product, QA, GTM, board skeptic) that reviews my repos against a written plan and reports to a single inbox for my decisions *(17 commits)*.
+- An ML equity-research product: FastAPI, TimescaleDB, Redis, XGBoost and React/TypeScript, with every daily prediction graded against the real outcome *(263 commits)*.
+- [kaabil](https://github.com/saivenukiran/kaabil) *(public)*: a voice-first medicine reminder and safety companion, built for the Scaler × Wispr "Build Out Loud" hackathon *(30 commits)*.
 
 <h3 align="left">🤝 Open-source contributions</h3>
 
