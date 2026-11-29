@@ -6,7 +6,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=saivenukiran&label=Profile%20views&color=0e75b6&style=flat" alt="saivenukiran" /> </p>
 
 - 🔭 Software Engineer at **Glidewell Dental**: building and running services on AWS and Kubernetes, on regulated healthcare data
-- 🚀 Founder of a small AI products company, where I build the **layers underneath AI products**: an LLM inference engine, agent runtimes, model training and AI-driven testing
+- 🚀 Outside my day job I build the **layers underneath AI products**: an LLM inference engine, agent runtimes, model training and AI-driven testing
 - 🧭 Previously **Technical Lead at Alcatel-Lucent Enterprise**: led a production team and worked directly with customers on deployments and incidents
 - 🔬 How I work: **measure first, find the real bottleneck, then optimise**, and report what doesn't work as plainly as what does
 - 🎯 Looking for **founding or senior engineer roles in AI agents, LLM inference or ML infrastructure**. Open to relocation (Switzerland, EU, UK, UAE)
@@ -15,7 +15,7 @@
 
 <h3 align="left">🤖 Recent work: AI infrastructure and agents (2026)</h3>
 
-My product repositories are private (commercial work). Below is a high-level view, and I'm happy to give a live demo of any of it.
+These repositories are private. Below is a high-level view, and I'm happy to give a live demo of any of it.
 
 **LLM and vision-language inference engine** · Rust, CUDA/C++ · Feb 2026 to now
 - A from-scratch engine: one binary with an OpenAI-compatible API (also Anthropic Messages), a web UI and a Windows desktop app. It serves consumer and datacenter NVIDIA GPUs on Windows and Linux and takes text, image, audio and video input.
