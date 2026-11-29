@@ -44,7 +44,7 @@ These repositories are private. Below is a high-level view, and I'm happy to giv
 - 1,254 tests, all run against live Splunk, Elasticsearch, Keycloak and TimescaleDB.
 
 **More**
-- A "leadership council" of role-based Claude Code agents (CTO, product, QA, GTM, board skeptic) that reviews my product repos against a written plan and reports to a single founder inbox.
+- A "leadership council" of role-based Claude Code agents (CTO, product, QA, GTM, board skeptic) that reviews my repos against a written plan and reports to a single inbox for my decisions.
 - An ML equity-research product: FastAPI, TimescaleDB, Redis, XGBoost and React/TypeScript, with every daily prediction graded against the real outcome.
 - [kaabil](https://github.com/saivenukiran/kaabil) *(public)*: a voice-first medicine reminder and safety companion, built for the Scaler × Wispr "Build Out Loud" hackathon.
 
