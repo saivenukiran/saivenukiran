@@ -80,6 +80,9 @@ Counts are commits on each repository's main branch, as of November 2026: **6,07
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=saivenukiran&hide_border=true" alt="Streak stats" />
 </p>
+<p align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=saivenukiran&bg_color=0d1117&color=0e75b6&line=0e75b6&point=ffffff&area=true&hide_border=true" alt="Contribution graph" />
+</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=90&section=footer" alt="" />
 
