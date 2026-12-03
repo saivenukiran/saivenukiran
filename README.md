@@ -74,14 +74,11 @@ Counts are commits on each repository's main branch, as of November 2026: **6,07
 ## 📊 GitHub activity
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=saivenukiran&show_icons=true&rank_icon=github&include_all_commits=true&count_private=true&locale=en" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=saivenukiran&locale=en&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5" alt="Top languages" />
+<img src="https://streak-stats.demolab.com?user=saivenukiran&theme=dark&background=0d1117&hide_border=true" alt="Contributions and streak" />
 </p>
+
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=saivenukiran&hide_border=true" alt="Streak stats" />
-</p>
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=saivenukiran&bg_color=0d1117&color=0e75b6&line=0e75b6&point=ffffff&area=true&hide_border=true" alt="Contribution graph" />
+<img width="100%" src="https://ghchart.rshah.org/0e75b6/saivenukiran" alt="Contribution calendar" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=90&section=footer" alt="" />
