@@ -78,7 +78,7 @@ Counts are commits on each repository's main branch, as of November 2026: **6,07
 </p>
 
 <p align="center">
-<img width="100%" src="https://ghchart.rshah.org/0e75b6/saivenukiran" alt="Contribution calendar" />
+<img width="100%" src="https://raw.githubusercontent.com/saivenukiran/saivenukiran/main/assets/snake.svg" alt="Snake eating my contribution graph" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=90&section=footer" alt="" />
