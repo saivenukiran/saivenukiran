@@ -4,6 +4,7 @@
 
 **AI Engineer · LLM inference · Agentic systems · Model training · 8+ years in production software**
 
+[![Govin Inference: download](https://img.shields.io/badge/Download-Govin_Inference_0.4.1--rc.1-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://github.com/saivenukiran/Govin-Inference/releases/tag/v0.4.1-rc.1)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saivenukiran/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saivenukiran@gmail.com)
 [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/saivenukiran)
